@@ -35,6 +35,7 @@ The internal ROMs dumped from several devices helped in improving and even manag
 | --- | --- | ----------------- | ----------- | ---------- | --------- | --------- |
 |  -  |  -  |  -                | TMP90C041N  |  -         | 22        | (not needed) |
 |  -  |  1K |  -                | TMP90C141N  |  -         | 22        | (not needed) |
+|  -  |  4K |  -                | TMP90C441N  |  -         | 22        | (not needed) |
 | 4K  | 128 | TMP90C400N        | TMP90C401N  | TMP90P800N | 35        | YES (using adapter) |
 | 8K  | 256 | TMP90C800N        | TMP90C801N  | TMP90P800N | 35        | YES (using adapter) |
 | **8K**  | **256** | **TMP90C840AN**       | **TMP90C841AN** | **TMP91P640N** | **22**        | **YES**   |
