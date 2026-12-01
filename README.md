@@ -41,6 +41,7 @@ The internal ROMs dumped from several devices helped in improving and even manag
 | 8K  | 256 | TMP90C802A        | TMP90C803A  | TMP90P802A | 23        | YES (using adapter - DIP40) |
 | **8K**  | **256** | **TMP90C840AN**       | **TMP90C841AN** | **TMP91P640N** | **22**        | **YES**   |
 | 8K  | 256 | TMP90C844AN       | TMP90C845AN | TMP90PH44N | 47        | NO        |
+| 8K  | 256 | TMP90C846         | -           | TMP90P846  | 20        | NO        |
 | 16K | 512 | TMP90CH02         | TMP90CH03   | TMP90PH02  | 23        | YES (using adapter - DIP40) |
 | **16K** | **512** | **TMP91C640N**        | **TMP91C641N**  | **TMP91P640N** | **22**        | **YES**   |
 | 16K | 320 | TMP91C642AN       | -           | TMP91P642N | 46        | NO        |
