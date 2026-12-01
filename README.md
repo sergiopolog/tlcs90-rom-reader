@@ -31,22 +31,22 @@ The internal ROMs dumped from several devices helped in improving and even manag
 
 ## TLCS-90 Series MCUs
 
-| ROM | RAM | CMOS MASK ROM MCU | CMOS NO ROM | PROM MCU   | RESET PIN | SUPPORTED BY THE READER |
-| --- | --- | ----------------- | ----------- | ---------- | --------- | --------- |
-|  -  |  -  |  -                | TMP90C041N  |  -         | 22        | (not needed) |
-|  -  |  1K |  -                | TMP90C141N  |  -         | 22        | (not needed) |
-|  -  |  4K |  -                | TMP90C441N  |  -         | 22        | (not needed) |
-| 4K  | 128 | TMP90C400N        | TMP90C401N  | TMP90P800N | 35        | YES (using adapter) |
-| 8K  | 256 | TMP90C800N        | TMP90C801N  | TMP90P800N | 35        | YES (using adapter) |
-| 8K  | 256 | TMP90C802A        | TMP90C803A  | TMP90P802A | 23        | YES (using adapter - DIP40) |
-| **8K**  | **256** | **TMP90C840AN**       | **TMP90C841AN** | **TMP91P640N** | **22**        | **YES**   |
-| 8K  | 256 | TMP90C844AN       | TMP90C845AN | TMP90PH44N | 47        | NO        |
-| 8K  | 256 | TMP90C846         | -           | TMP90P846  | 20        | NO        |
-| 16K | 512 | TMP90CH02         | TMP90CH03   | TMP90PH02  | 23        | YES (using adapter - DIP40) |
-| **16K** | **512** | **TMP91C640N**        | **TMP91C641N**  | **TMP91P640N** | **22**        | **YES**   |
-| 16K | 320 | TMP91C642AN       | -           | TMP91P642N | 46        | NO        |
-| 16k | 512 | TMP90CH44N        | TMP90CH45N  | TMP90PH44N | 47        | NO        |
-| **32K** | **1K**  | **TMP90CM40AN**       | **TMP90C141N**  | **TMP90PM40N** | **22**        | **YES** (not tested yet)  |
+| ROM | RAM | CMOS MASK ROM MCU | CMOS NO ROM | PROM MCU   | RESET PIN | Packages | SUPPORTED BY THE READER |
+| --- | --- | ----------------- | ----------- | ---------- | --------- | --------- | --------- |
+|  -  |  -  |  -                | TMP90C041A  |  -         | 22        | SDIP64<br/>QFP64 | (not needed) |
+|  -  |  1K |  -                | TMP90C141   |  -         | 22        | SDIP64<br/>QFP64 | (not needed) |
+|  -  |  4K |  -                | TMP90C441   |  -         | 22        | SDIP64<br/>QFP64 | (not needed) |
+| 4K  | 128 | TMP90C400         | TMP90C401   | TMP90P800  | 35        | SDIP64<br/>QFP64 | YES (using adapter) |
+| 8K  | 256 | TMP90C800         | TMP90C801   | TMP90P800  | 35        | SDIP64<br/>QFP64 | YES (using adapter) |
+| 8K  | 256 | TMP90C802A        | TMP90C803A  | TMP90P802A | 23        | DIP40<br/>SOP40  | YES (using adapter - DIP40) |
+| **8K**  | **256** | **TMP90C840A**        | **TMP90C841A**  | **TMP91P640**  | **22**        | **SDIP64<br/>QFP64** |  **YES**   |
+| 8K  | 256 | TMP90C844A        | TMP90C845A  | TMP90PH44  | 47        | SDIP64<br/>QFP64 | NO        |
+| 8K  | 256 | TMP90C846         | -           | TMP90P846  | 20        | DIP42<br/>QFP44  | NO        |
+| 16K | 512 | TMP90CH02         | TMP90CH03   | TMP90PH02  | 23        | DIP40<br/>SOP40  | YES (using adapter - DIP40) |
+| **16K** | **512** | **TMP91C640**         | **TMP91C641**   | **TMP91P640**  | **22**        | **SDIP64<br/>QFP64** | **YES**   |
+| 16K | 320 | TMP91C642AN       | -           | TMP91P642N | 46        | SDIP64<br/>QFP64 | NO        |
+| 16k | 512 | TMP90CH44N        | TMP90CH45N  | TMP90PH44N | 47        | SDIP64<br/>QFP64 | NO        |
+| **32K** | **1K**  | **TMP90CM40A**        | **TMP90C141**   | **TMP90PM40**  | **22**        | **SDIP64<br/>QFP64** | **YES** (not tested yet)  |
 
 **Bold** ones have the same pinout as NMK-215.
 Not supported ones have slighty different architecture, lacking of /NMI pin, making the Reader pcb not able to achieve the process.
