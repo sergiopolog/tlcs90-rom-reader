@@ -187,8 +187,8 @@ Below there is a table with the current known devices based on TLCS-90 series MC
 |  MO-91028  |  TMP91640  |  SDIP64  |  Jaleco  |  `cybattlr`  |   [**Yes**](https://github.com/mamedev/mame/blob/7b047641fe763667882a8c3320ad24163c63d327/src/mame/jaleco/megasys1.cpp#L3049)<br/>Thanks to **kuze**  |  6  |  [Link](img/mcu-mo91028.jpeg)  |
 |  MO-91044  |  ?  |  SDIP64  |  Jaleco  |  `hayaosi1`  |  No  |  -  |  -  |
 |  MO-92033  |  TMP91640  |  SDIP64  |  Jaleco  |  `peekaboo`  |  [**Yes**](https://github.com/mamedev/mame/blob/225c0586cb9f0f3c8fb234736ba2863dffa12c69/src/mame/jaleco/megasys1.cpp#L4424)  |  4  |  [Link](img/mcu-mo92033.jpeg)  |
+|  -  |  TMP91640  |  QFP64  |  Peyper  |  `lancelot`<br/>(Sir Lancelot Pinball)  |  No  |  -  |  -  |
 |  -  |  TMP90840  |  QFP64  |  Toshiba  |  T1600 Laptop PSU  |  [**Yes**](bin/mcu-t1600psu.bin)<br/>Using adapter located at [adapter/tmp90c840-qfc2sdip](adapter/tmp90c840-qfc2sdip)  |  4  |  [Link](img/mcu-t1600psu.jpeg)  |
-|  -  |  TMP91640  |  QFP64  |  Toshiba  |  `lancelot`<br/>(Sir Lancelot Pinball)  |  No  |  -  |  -  |
 
 If you find more devices based on this MCU series, have additional info or successfully dump some, please let me know to add them to the above table, just as reference. 
 
